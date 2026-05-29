@@ -1,0 +1,6 @@
+---THIS MIGRATION WAS RUN THROUGH SQL EDITOR -- NOT AVAILABLE IN MIGRATION HISTORY---
+
+ALTER TABLE public.accounts
+  ADD COLUMN IF NOT EXISTS webhook_secret      text,
+  ADD COLUMN IF NOT EXISTS default_campaign_id uuid
+    REFERENCES public.campaigns(id) ON DELETE SET NULL;

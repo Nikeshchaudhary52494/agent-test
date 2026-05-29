@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/drain-leads",
+      "schedule": "*/30 * * * *"
+    },
+    {
+      "path": "/api/cron/sync-campaign-status",
+      "schedule": "35 3,13 * * *"
+    }
+  ]
+}
